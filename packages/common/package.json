@@ -1,0 +1,13 @@
+{
+  "name": "common",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "exports":{
+    "./types":"./types.ts"
+  },
+  "dependencies": {
+    "typescript": "^5.8.3",
+    "zod": "^3.25.7"
+  }
+}
