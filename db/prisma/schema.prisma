@@ -11,7 +11,7 @@ generator client {
 
 datasource db {
   provider = "postgresql"
-  url      = "postgresql://Database1_owner:fIhHFlp16Wat@ep-spring-king-a5c4ya9w-pooler.us-east-2.aws.neon.tech/Database1?sslmode=require"
+  url      = env(DATABASE_URL)
 }
 
 model User {
